@@ -1,0 +1,57 @@
+body {
+background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+color: #333;
+}
+.navbar-brand {
+  font-size: 1.5rem;
+font-weight: bold;
+}
+.p-crd {
+  border: 1px solid #ccc;
+border-radius: 5px;
+}
+.c-img {
+  object-fit: cover;
+background-color: #e9ecef;
+  height: 200px;
+display: block;
+  width: 100%;
+border-bottom: 1px solid #ddd
+}
+.c-bdy {
+  padding: 15px;
+}
+.card-title {
+  color: #111;
+font-weight: bold;
+  font-size: 18px;
+}
+.card-text {
+  font-size: 14px;
+color: #555;
+}
+.add-btn {
+  font-weight: bold;
+background-color: #0d6efd;
+  border: none;
+}
+.t-head {
+  padding-bottom: 5px;
+border-bottom: 2px solid #0d6efd;
+  display: inline-block;
+color: #222
+}
+.ftr {
+  width: 100%;
+margin-top: 30px;
+  font-size: 14px;
+}
+#emp-c {
+  color: #777;
+font-style: italic;
+}
+#chk-btn {
+  font-weight: bold;
+padding: 8px 25px;
+}
